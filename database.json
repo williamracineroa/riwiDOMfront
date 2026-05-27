@@ -1,0 +1,11 @@
+{
+    "users": [
+        {
+            "id": 1001,
+            "name": "admin",
+            "email": "admin@example.com"
+        }
+    ],
+
+    "tasks": []   
+}
